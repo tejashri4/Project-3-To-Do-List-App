@@ -3,7 +3,7 @@
 # 📝 **To-Do List App**
 
 A clean, responsive, and interactive **To-Do List Web App** using **HTML**, **CSS**, and **JavaScript**. This app lets you add, complete, and delete tasks — perfect for practicing DOM manipulation and UI design.
-
+  
 ---
 
 ## 🔧 **Features**
